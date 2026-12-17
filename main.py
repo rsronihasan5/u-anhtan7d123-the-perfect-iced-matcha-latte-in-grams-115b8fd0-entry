@@ -4,6 +4,12 @@
 Deterministic, standard library only. An optional first argument may name
 an output file or directory for local verification; the grader passes no
 argument, so the default is /output/entry.txt.
+
+The recipe uses the full character budget on purpose: exact grams for
+matcha, water, milk, honey and ice, the 75°C water temperature, the
+sift-and-W-whisk technique, the milk-then-matcha layering order, and one
+temperature tip. It is validated against the 1-500 character gate before
+anything is written.
 """
 
 import sys
