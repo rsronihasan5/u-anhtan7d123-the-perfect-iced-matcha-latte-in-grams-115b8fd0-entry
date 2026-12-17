@@ -4,8 +4,7 @@
 ![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/rsronihasan5/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0-entry/rank.svg)
 ![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/rsronihasan5/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0-entry/reward.svg)
 
-Entry for the make.fun competition:
-https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0
+Entry for the [make.fun bounty](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 
 Also: https://make.fun/c/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0
 
